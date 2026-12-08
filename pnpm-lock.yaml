@@ -305,11 +305,11 @@ importers:
         specifier: 12.0.4
         version: 12.0.4(@nestjs/common@12.6.3(reflect-metadata@0.2.2)(rxjs@7.8.2)(supports-color@10.2.2))(@nestjs/core@12.6.3)
       '@restatedev/restate-sdk':
-        specifier: 1.18.4
-        version: 1.18.4
+        specifier: 1.19.0
+        version: 1.19.0
       '@restatedev/restate-sdk-clients':
-        specifier: 1.18.4
-        version: 1.18.4
+        specifier: 1.19.0
+        version: 1.19.0
       argon2:
         specifier: 0.45.1
         version: 0.45.1
@@ -467,11 +467,11 @@ importers:
   infra/tests:
     devDependencies:
       '@restatedev/restate-sdk':
-        specifier: 1.18.4
-        version: 1.18.4
+        specifier: 1.19.0
+        version: 1.19.0
       '@restatedev/restate-sdk-clients':
-        specifier: 1.18.4
-        version: 1.18.4
+        specifier: 1.19.0
+        version: 1.19.0
 
   libs/common:
     dependencies:
@@ -522,11 +522,11 @@ importers:
         specifier: 3.4.0
         version: 3.4.0
       '@restatedev/restate-sdk':
-        specifier: 1.18.4
-        version: 1.18.4
+        specifier: 1.19.0
+        version: 1.19.0
       '@restatedev/restate-sdk-clients':
-        specifier: 1.18.4
-        version: 1.18.4
+        specifier: 1.19.0
+        version: 1.19.0
       '@testcontainers/mongodb':
         specifier: 12.2.1
         version: 12.2.1(supports-color@10.2.2)
@@ -1712,14 +1712,14 @@ packages:
   '@protobufjs/utf8@1.1.2':
     resolution: {integrity: sha512-b1UQwcEZ4yCnMCD8DAL1VlbvBJE9/IX4FTIp7BG1xYpf29SLazLSrqUkj4w7Y5y7cCVP6E5tcqqcI0xemPkHug==}
 
-  '@restatedev/restate-sdk-clients@1.18.4':
-    resolution: {integrity: sha512-nVhzTcG/oIWRUlaWcg3ylRaF2lab64KGgQ4aiwrVlIruolaqwKMUesxqxtp/n+LTCBAz8Xc7QBir2S7bajKNDQ==}
+  '@restatedev/restate-sdk-clients@1.19.0':
+    resolution: {integrity: sha512-cGnHuSHpOjhw+UoVC5d324wQPAp9ioBQgWWxlKUzJ3wUVtmoFaJgXiHdLmWE8Xx0XzAOSShVzEM/LqLZR6/HXQ==}
 
-  '@restatedev/restate-sdk-core@1.18.4':
-    resolution: {integrity: sha512-HOveTHC9cKYBXfbkZm5C6Swm2P8Pzn+hFZRAJcFHvTRbrxrdk0eTEdJK1CgO8n8+sidLf0TjXzE9UMf4LAnhsg==}
+  '@restatedev/restate-sdk-core@1.19.0':
+    resolution: {integrity: sha512-XnfE4k9jPmWGwmL+u0y8ZsfPdfo2JDULoVlMLtFZwka9EzjU0N5Xx8IysDx5no+p3UkQmIn3stLzOlcykXneXg==}
 
-  '@restatedev/restate-sdk@1.18.4':
-    resolution: {integrity: sha512-zdKPdJv/eHfvlyau6gP318s0iiIGjkFzCzZ0++ljmDMZco63etbfVeAj2G+0egrnHHW/3LoJ+k6C0FLJYaW2dA==}
+  '@restatedev/restate-sdk@1.19.0':
+    resolution: {integrity: sha512-TXroUwf89MMorPb+h7Gel0OjHsH3cAy+T5vBz6YDEO2rMc4mZ8qxW6qCC1X5VRsmtWm4EjFP3KfTugeP2Jc0ZQ==}
 
   '@rolldown/binding-android-arm-eabi@1.2.6':
     resolution: {integrity: sha512-b+jTcARdTiFLI6jB4a5XjTm0RWd6KcRfQj/I2356fxUZemiho9zQLxo0RtCuMDAyKcLo6cEltkgbQp6d1+sjjQ==}
@@ -6261,15 +6261,15 @@ snapshots:
 
   '@protobufjs/utf8@1.1.2': {}
 
-  '@restatedev/restate-sdk-clients@1.18.4':
+  '@restatedev/restate-sdk-clients@1.19.0':
     dependencies:
-      '@restatedev/restate-sdk-core': 1.18.4
+      '@restatedev/restate-sdk-core': 1.19.0
 
-  '@restatedev/restate-sdk-core@1.18.4': {}
+  '@restatedev/restate-sdk-core@1.19.0': {}
 
-  '@restatedev/restate-sdk@1.18.4':
+  '@restatedev/restate-sdk@1.19.0':
     dependencies:
-      '@restatedev/restate-sdk-core': 1.18.4
+      '@restatedev/restate-sdk-core': 1.19.0
 
   '@rolldown/binding-android-arm-eabi@1.2.6':
     optional: true
